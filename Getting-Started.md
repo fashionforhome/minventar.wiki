@@ -22,7 +22,7 @@ This pages describes all necessary information and steps about Minventar to be a
     `cd web`
     `npm install`
 
-3. Configure the credentials for the MongoDB in '<path_to_minventar>/app/config/config.yml' under parameters.mongo_connection_string
+3. Configure the credentials for the MongoDB in '\<path_to_minventar\>/app/config/config.yml' under parameters.mongo_connection_string
 
 4. Start the internal webserver of Symfony
 
@@ -34,6 +34,6 @@ This pages describes all necessary information and steps about Minventar to be a
 
 1. Perform steps 1 to 3 of the configuration for dev system
 2. Find a web server where Minventar should run on
-3. Configure the web root directory of the server to '<path_to_minventar>/web'
+3. Configure the web root directory of the server to '\<path_to_minventar\>/web'
 4. Start the server
 5. Minventar should now be accessible under '<web_server_domain>/minventar'
