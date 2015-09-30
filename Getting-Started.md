@@ -19,7 +19,9 @@ This pages describes all necessary information and steps about Minventar to be a
 2. Navigate into the Minventar directory and install the PHP dependencies using composer and the JavaScript dependencies using npm
 
  `composer install`
+
  `cd web`
+
  `npm install`
 
 3. Configure the credentials for the MongoDB in '\<path_to_minventar\>/app/config/config.yml' under parameters.mongo_connection_string
