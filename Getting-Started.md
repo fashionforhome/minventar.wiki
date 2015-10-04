@@ -30,7 +30,7 @@ This pages describes all necessary information and steps about Minventar to be a
 
     `php app/console server:run`
 
-5. The Minventar now runs and you can check it out under http://localhost:8000/app_dev.php/minventar
+5. The Minventar now runs and you can check it out under [http://localhost:8000/app_dev.php/minventar](http://localhost:8000/app_dev.php/minventar)
 
 ### Configuration for live system
 
