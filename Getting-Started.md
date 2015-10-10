@@ -2,12 +2,12 @@ This pages describes all necessary information and steps about Minventar to be a
 
 ## Installing Minventar
 ### Requirements
-1. PHP 5.5 or higher
-2. MongoDB 2.6 or a newer release of MongoDB 2.x
-3. MongoDB extension for PHP (Guide: http://docs.mongodb.org/ecosystem/drivers/php/)
-4. Git
-5. Composer
-6. npm
+1. [PHP 5.5 or higher](http://php.net/downloads.php)
+2. [MongoDB 2.6 or a newer release of MongoDB 2.x](https://www.mongodb.org/downloads)
+3. [MongoDB extension for PHP](http://docs.mongodb.org/ecosystem/drivers/php/)
+4. [Git](https://git-scm.com/downloads)
+5. [Composer](https://getcomposer.org/download/)
+6. [npm](https://nodejs.org/en/)
 
 ### Configuration for dev system
 
